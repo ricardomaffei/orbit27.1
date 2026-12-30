@@ -1,0 +1,23 @@
+ORBIT - METTERLA SU GITHUB E INSTALLARLA SUL TELEFONO
+
+1) SU GITHUB (gratis, dal browser, senza programmare)
+   - Vai su github.com, accedi e premi "New repository". Nome: orbit. Scegli "Public". Premi "Create repository".
+   - Nella pagina del repository premi "uploading an existing file" (oppure Add file > Upload files).
+   - Trascina TUTTI i file di questa cartella (index.html, sw.js, manifest.webmanifest e le icone .png). Premi "Commit changes".
+   - Vai in Settings > Pages. In "Branch" scegli "main" e "/ (root)". Premi Save.
+   - Dopo 1-2 minuti in alto compare l'indirizzo: https://TUONOME.github.io/orbit/  (salvalo).
+
+2) SUL TELEFONO
+   Android: apri l'indirizzo in Chrome > menu (tre puntini) > "Installa app".
+   iPhone: apri l'indirizzo in Safari > Condividi > "Aggiungi alla schermata Home".
+
+3) PORTARE I DATI
+   I dati restano nel browser del dispositivo. Per spostarli: in Orbit apri Impostazioni (icona a cursori) >
+   "Copia i dati", poi sul nuovo dispositivo Impostazioni > incolla > Ripristina.
+   Gli allegati (file) non sono inclusi.
+
+4) AGGIORNAMENTI
+   Quando c'è una versione nuova, sostituisci index.html nel repository (Add file > Upload files, stesso nome).
+   L'app si aggiorna alla riapertura.
+
+Nota: dettatura vocale e salvataggio file con il pulsante "Salva" funzionano solo dentro Claude.
